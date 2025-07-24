@@ -18,7 +18,7 @@ Go to this link, select the operating system that matches you and download Sumat
 
 # **Workflow**
 1. Open your Sublime Text and load in your thesis template and start editing.
-2. Open the Windows Terminal and use > `cd` .\your thesis template file location\. 
+2. Open the Windows Terminal and use > `cd` .\your thesis template file location\ . 
 3. Compile thesis template by > `xelatex` main.
 4. Compile the reference by > `biber` main.
 5. After finishing all editing compile twice > `xelatex` main.
