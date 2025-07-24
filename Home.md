@@ -18,12 +18,13 @@ Go to this link, select the operating system that matches you and download Sumat
 
 # **Workflow**
 1. Open your Sublime Text and load in your thesis template and start editing.
-2. Open the Windows Terminal and use > `cd` .\your thesis template file location\.
-* The file path cannot contain spaces ( ) or dashes (-) 
+2. Open the Windows Terminal and use > `cd` .\your_thesis_template_file_location\ .
+* The file path cannot contain spaces ( ) or dashes (-) .
 3. Compile thesis template by > `xelatex` main.
+* During the compiling, you will be asked to download the package required by the thesis template. Just install it.
 4. Compile the reference by > `biber` main.
 5. After finishing all editing compile twice > `xelatex` main.
-* `xelatex` -> `biber` -> `xelatex` -> `xelatex`
+* `xelatex` -> `biber` -> `xelatex` -> `xelatex`.
 6. Open your SumatraPDF and check the compiled pdf file.
 
 
