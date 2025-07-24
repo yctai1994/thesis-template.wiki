@@ -17,7 +17,7 @@ You must have:
 ## 2. Import `.ris` into Zotero
 
 In Zotero:
-* Go to `File` → `Import`...
+* Go to `File` → `Import…`
 * Select the `.ris` file you downloaded.
 * The reference will be added to your library.
 
@@ -28,10 +28,9 @@ In Zotero:
 
 ## 3. Export to `.bib` file with Better BibTeX
 
-* Right-click the reference → `Export Item`...
-* Choose `Better BibTeX` → `copy BibLaTeX to clipboard`.
 <img src="https://raw.githubusercontent.com/yctai1994/thesis-template/refs/heads/main/zotero-guide/07.png" width="640">
 
+* Right-click the reference → `Better BibTeX` → `copy BibLaTeX to clipboard`.
 * Save it into your thesis project folder (e.g., `references.bib`).
 * When exporting, ensure the citation key is set clearly (e.g., `Nature.556.43.2018`).
 
