@@ -6,7 +6,7 @@ You must have:
 
 # 📥 Step-by-Step Usage
 
-## 1. Download a .ris file
+## 1. Download a `.ris` file
 
 1. Go to the article page (e.g., https://doi.org/10.1038/nature26160).
 2. Download the citation in `.ris` format (often via "Export Citation" or similar).
