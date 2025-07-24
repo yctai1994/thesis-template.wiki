@@ -1,5 +1,3 @@
-To use LaTex in Windows system!
-
 # **Download the MikTex**
 Go to this link and download the Windows version MikTex.
 * https://miktex.org/download
